@@ -29,3 +29,9 @@ Open `Ezorsia V2.sln` in Visual Studio 2022 and build **`Release | x86`**.
 * Upstream framework by **444Ro666** (`MapleEzorsia-v2`)
 * **Microsoft Detours**
 * **Google Gemini**
+
+## Disclaimer
+
+This project is provided strictly for educational, interoperability, and accessibility research purposes (adding optional WASD key-mapping ergonomics). It does **not** contain, distribute, or bundle any copyrighted game binaries, assets, or proprietary data files, nor does it provide gameplay cheats or automation.
+
+MapleStory and all related trademarks and assets are the property of Nexon Korea Corporation / Nexon America Inc. This independent open-source project is not affiliated with, endorsed by, or sponsored by Nexon. Use at your own discretion and in accordance with applicable laws and server terms.
