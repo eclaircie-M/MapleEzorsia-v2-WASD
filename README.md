@@ -5,7 +5,8 @@ A fork of **444Ro666/MapleEzorsia-v2** adding native **WASD character movement**
 ## What's Added
 
 * **Native WASD Movement**: Hooks `CInputSystem::IsKeyPressed` (`0x0059a25a`) to map `W/A/S/D` to `Up/Left/Down/Right` while keeping arrow keys working.
-* **No Chat Conflict**: Typing in chat or login boxes works normally without moving your character.
+* **Portal / Ladder Interactions**: Hooks `CUserLocal::OnKey` (`0x0094c856`). When WASD is enabled, an incoming `'W'` key event is rewritten to `VK_UP` (`0x26`, with the `DIK_UP` `0xC8` scan code patched into `lParam`) right before the original call, natively routing into `CUserLocal::TryEnterPortal` (`0x0094df9b`) for portal entry, ladder climbing, and rope grabbing.
+* **No Chat Conflict**: Typing in chat or login boxes works normally — chat input goes through the Windows message queue (`WM_CHAR`), while `CUserLocal::OnKey` only receives field character key events when no UI edit box holds focus, so the two paths are naturally isolated.
 * **Packed Client Support**: As same as MapleEzorsia v2
 * **Config Toggle**: Controlled via `config.ini`.
 
